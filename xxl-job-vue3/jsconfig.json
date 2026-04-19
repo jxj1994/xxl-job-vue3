@@ -1,0 +1,22 @@
+    {
+      "compilerOptions": {
+        // 忽略 TypeScript 6.0 中已弃用的选项警告（如 baseUrl）
+        "ignoreDeprecations": "6.0",
+        // paths
+        "baseUrl": ".",
+        "paths": {
+          "~@/*": ["src/*"],
+          "~/*": ["src/*"],
+          "@/*": ["src/*"],
+          "~#/*": ["src/enums/*"]
+        }
+      },
+      "include": [
+        "src/**/*.js",
+        "src/**/*.ts",
+        "src/**/*.d.ts",
+        "src/**/*.tsx",
+        "src/**/*.vue",
+        "types/**/*.d.ts"
+      ]
+    }
